@@ -14,7 +14,7 @@ never sent anywhere. Hosted on GitHub Pages; all links are relative.
 - `modules.html`: list of training modules, with each visitor's progress
 - `module.html`: one template for every module, opened as `module.html?m=<module-id>`
 - `about.html`: about this site and credits
-- `privacy.html`: privacy notice
+- `privacy.html`: privacy information for visitors
 - `style.css`: shared styling
 - `site-header.js`: on narrow screens, folds the main navigation behind a menu button and hides the header while scrolling down
 - `home.js`: opens one block card at a time on the landing page
