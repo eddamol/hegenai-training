@@ -63,7 +63,7 @@
         return lines;
     }
 
-    // Module 4: the skill file text. downloads/module-4/SKILL.md holds the same lines; change both together.
+    // Module 4: the skill file text, shown in Make it and saved from there as SKILL.md.
     var M4_SKILL_LINES = [
         "---",
         "name: rubric-feedback",
