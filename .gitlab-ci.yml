@@ -1,0 +1,15 @@
+# Publishes the site with GitLab Pages. Only the files the site needs are
+# copied into public/; README.md and dot-files stay out.
+pages:
+  image: alpine:latest
+  script:
+    - mkdir public
+    - cp index.html modules.html module.html about.html privacy.html public/
+    - cp style.css public/
+    - cp *.js public/
+    - cp -r modules assets downloads public/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
