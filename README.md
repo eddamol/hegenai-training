@@ -28,7 +28,7 @@ never sent anywhere. Hosted on GitHub Pages; all links are relative.
 - `form.js`: draws a module's numbered form and keeps its values in the browser under `hegenai:form:<module-id>:v1`
 - `make-it.js`: draws the live prompt in a module's Make it block (built from the form's saved values, or from a template, with a copy button and optional file download) and adds tick boxes to a checklist
 - `downloads/`: files trainees download, such as `practice-log-module-1.docx` (one practice log per module). The Word file is edited in Word from now on; it is no longer generated from a script
-- `downloads/module-2/`: Module 2's `SKILL.md` (the same lines as `M2_SKILL_LINES` in `modules/module-2-feedback-genai-declarations.js`; change both together) and `declaration-guide.docx`
+- `downloads/module-2/`: Module 2's `declaration-guide.docx`. Its `SKILL.md` is not stored: the page saves `M2_SKILL_LINES` (in `modules/module-2-feedback-genai-declarations.js`) as the file
 - `resources.js`: opens a module's materials (for example a sample case) in a panel beside the blocks, or full screen on narrow screens
 - `assets/module-1/`: pictures used in Module 1 (`aias-figure-1.png`)
 - `assets/module-2/`: the video in Module 2's Make it block, step 3 (`agent-setup.mp4`)
@@ -298,9 +298,15 @@ it, or its whole text if it has none. Its label reads "Copied" for a moment,
 and a status line next to it (added if missing) tells screen readers. Copy
 buttons under prompt boxes use the same code (`make-it.js`). A prompt box's
 body has the id `text-<text id>-body`, so a button placed elsewhere can copy it;
-Module 2's Make it puts "Copy skill text" next to the "Download SKILL.md" link
-this way (`data-copy-target="text-make-skill-body"`). Module 2's
-"Sample declarations" puts each sample's entries in a box with an id:
+Module 2's Make it puts "Copy skill text" next to the "Download SKILL.md" button
+this way (`data-copy-target="text-make-skill-body"`).
+
+A button with `data-download-target="<id>"` and `data-download-name="<file name>"`
+saves the same text as a file instead, with a final newline (`make-it.js`). Module 2
+uses it for SKILL.md in Make it and in its Skill panel, so the file is never stored
+separately.
+
+Module 2's "Sample declarations" puts each sample's entries in a box with an id:
 
 ```html
 <p class="prompt-actions"><button type="button" class="pill-button pill-button-secondary" data-copy-target="m2-sample-a">Copy sample A</button></p>

@@ -22,7 +22,7 @@
         '</figure>';
 
     // Module 2: the skill file text, one line per paragraph in the box.
-    // downloads/module-2/SKILL.md holds the same lines; change both together.
+    // The Download SKILL.md buttons in Make it and in the Skill panel save these lines as the file.
     var M2_SKILL_LINES = [
         '---',
         'name: declaration-feedback',
@@ -169,12 +169,12 @@
     ];
 
     // Text to paste into the agent, as a box for the side panel. One paragraph per line;
-    // {{...}} marks a filled-in value. bodyId lets a copy button (make-it.js) find the text;
-    // download, if given, adds a link to that file.
+    // {{...}} marks a filled-in value. bodyId lets the copy button (make-it.js) find the text;
+    // download, if given, adds a button that saves the same text as a file (make-it.js).
     function m2PasteTextHtml(note, lines, bodyId, download) {
         var html = '<p class="prompt-actions">' +
             '<button type="button" class="pill-button" data-copy-target="' + bodyId + '">Copy text</button>' +
-            (download ? '<a class="pill-button" href="' + download.href + '" download>' + download.label + '</a>' : '') +
+            (download ? '<button type="button" class="pill-button" data-download-target="' + bodyId + '" data-download-name="' + download.filename + '">' + download.label + '</button>' : '') +
             '</p>';
         html += '<p class="resource-note">' + note + '</p><div class="text-box prompt-box"><div class="text-box-body" id="' + bodyId + '">';
         lines.forEach(function (line) {
@@ -505,7 +505,7 @@
                     '<li>' +
                     '<p><strong>Download the skill.</strong> It is the same for every course. Keep the file name SKILL.md.</p>' +
                     '<div data-text="make-skill"></div>' +
-                    '<p class="prompt-actions"><a class="pill-button" href="downloads/module-2/SKILL.md" download>Download SKILL.md</a>' +
+                    '<p class="prompt-actions"><button type="button" class="pill-button" data-download-target="text-make-skill-body" data-download-name="SKILL.md">Download SKILL.md</button>' +
                     '<button type="button" class="pill-button pill-button-secondary" data-copy-target="text-make-skill-body">Copy skill text</button></p>' +
                     '</li>' +
                     '<li>' +
@@ -627,7 +627,7 @@
                 group: "Module materials",
                 title: "Skill (SKILL.md)",
                 html: m2PasteTextHtml('(The skill file, the same for every course.)', M2_SKILL_LINES, 'm2-panel-skill-body',
-                    { href: 'downloads/module-2/SKILL.md', label: 'Download SKILL.md' })
+                    { filename: 'SKILL.md', label: 'Download SKILL.md' })
             },
             {
                 id: "example-feedback",

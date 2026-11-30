@@ -153,6 +153,20 @@
         }).join('\n');
     }
 
+    // Saves text as a file in the browser, with a final newline. Returns the file name.
+    function saveTextFile(text, filename) {
+        var blob = new Blob([text + '\n'], { type: 'text/markdown;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var link = create('a');
+        link.href = url;
+        link.download = filename || 'file.md';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        return link.download;
+    }
+
     function copyText(text) {
         if (navigator.clipboard && window.isSecureContext) {
             return navigator.clipboard.writeText(text);
@@ -284,16 +298,8 @@
         if (downloadButton) {
             downloadButton.addEventListener('click', function () {
                 try {
-                    var blob = new Blob([current + '\n'], { type: 'text/markdown;charset=utf-8' });
-                    var url = URL.createObjectURL(blob);
-                    var link = create('a');
-                    link.href = url;
-                    link.download = spec.download.filename || 'file.md';
-                    document.body.appendChild(link);
-                    link.click();
-                    document.body.removeChild(link);
-                    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-                    status.textContent = 'Downloaded ' + link.download + '.';
+                    var filename = saveTextFile(current, spec.download.filename);
+                    status.textContent = 'Downloaded ' + filename + '.';
                 } catch (error) {
                     status.textContent = NOT_COPIED;
                 }
@@ -387,6 +393,27 @@
             button.textContent = button.getAttribute('data-label');
             status.textContent = NOT_COPIED;
         });
+    });
+
+    // A button with data-download-target="<id>" and data-download-name="<file name>" saves
+    // the text of that element as a file, read the same way as for copying. Used where a
+    // fixed text box or a module material offers its text as a file.
+    document.addEventListener('click', function (event) {
+        var button = event.target.closest ? event.target.closest('[data-download-target]') : null;
+        if (!button) return;
+        var target = document.getElementById(button.getAttribute('data-download-target'));
+        if (!target) return;
+        var status = button.parentNode.querySelector('.copy-status');
+        if (!status) {
+            status = create('span', 'copy-status');
+            status.setAttribute('role', 'status');
+            button.parentNode.appendChild(status);
+        }
+        try {
+            status.textContent = 'Downloaded ' + saveTextFile(linesOf(target), button.getAttribute('data-download-name')) + '.';
+        } catch (error) {
+            status.textContent = 'Could not download. Copy the text instead.';
+        }
     });
 
     window.HEGenAIMakeIt = { renderPrompt: renderPrompt, setupChecklists: setupChecklists };
