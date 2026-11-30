@@ -1,5 +1,9 @@
-// The "Make it" block of Module 1: a prompt built live from the Try it form, and a
-// checklist whose ticks are saved next to the form's values (form.js).
+// Live prompts and checklists for the Make it blocks of every module. A live prompt is
+// built from the values saved by the module's form (form.js). By default it is Module 1's
+// policy and declaration guide prompt (buildLines below); other modules give a template
+// in their texts entry (kind: "live-prompt") and never use Module 1's builder.
+// Checklist ticks are saved next to the form's values. Copy and download buttons
+// elsewhere on the page are handled here too (data-copy-target, data-download-target).
 // Exposes window.HEGenAIMakeIt:
 //   renderPrompt(slot, moduleId, scope)   fills slot with the prompt box and its copy button
 //   setupChecklists(container, moduleId)  adds tick boxes to each <ol data-checklist>

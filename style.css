@@ -2462,6 +2462,58 @@ mark.fill-in {
     margin: 8px 0 0;
 }
 
+/* A thin line between two parts of a block. */
+.section-divider {
+    margin: 24px 0;
+    border: 0;
+    border-top: 1px solid #c9ccd2;
+}
+
+/* Writing box with copy and clear buttons (Try it). */
+.writing-box {
+    margin: 12px 0;
+}
+
+.writing-label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.writing-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    max-width: 640px;
+    margin: 12px 0 0;
+}
+
+.writing-actions[hidden] {
+    display: none;
+}
+
+.writing-actions .link-button {
+    margin-left: auto;
+}
+
+.writing-status {
+    flex-basis: 100%;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.writing-status:empty {
+    display: none;
+}
+
+/* ==========================================================================
+   Module layouts: figures, tables and boxes that only one module, or a few,
+   use. The shared parts of block content (callouts, drop-downs, steps,
+   checks, prompt boxes) are defined above.
+   ========================================================================== */
+
 /* Module 3: criteria in two columns, checkable (bright) beside the brief (faded). */
 .criteria-compare {
     margin: 12px 0 4px;
@@ -2838,7 +2890,7 @@ mark.fill-in {
     color: var(--text-muted);
 }
 
-/* Two-way slider (see buildSlider in modules/module-2-feedback-genai-declarations.js). A banner holds a track with two
+/* Two-way slider (see m2BuildSlider in modules/module-2-feedback-genai-declarations.js). A banner holds a track with two
    options; the thumb slides to the chosen one and the matching panel shows below. No script:
    radio buttons and :has(). By default the first option is green and the second red;
    add slider-reversed to swap them. Colours match the .check-label-ok and .check-label-miss tags. */
@@ -2994,52 +3046,6 @@ mark.fill-in {
 .check-label-miss {
     background-color: #f8e1df;
     color: #8a1c17;
-}
-
-/* A thin line between two parts of a block. */
-.section-divider {
-    margin: 24px 0;
-    border: 0;
-    border-top: 1px solid #c9ccd2;
-}
-
-/* Writing box with copy and clear buttons (Try it). */
-.writing-box {
-    margin: 12px 0;
-}
-
-.writing-label {
-    display: block;
-    margin-bottom: 4px;
-    font-weight: 700;
-}
-
-.writing-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px 16px;
-    max-width: 640px;
-    margin: 12px 0 0;
-}
-
-.writing-actions[hidden] {
-    display: none;
-}
-
-.writing-actions .link-button {
-    margin-left: auto;
-}
-
-.writing-status {
-    flex-basis: 100%;
-    color: var(--text-muted);
-    font-size: 0.9rem;
-}
-
-.writing-status:empty {
-    display: none;
 }
 
 /* Module 4: a rubric as a table, criteria down the side and levels across. */

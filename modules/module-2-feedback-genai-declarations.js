@@ -144,7 +144,7 @@
     // A slider with two positions that shows one of two panels (styles: .slider in style.css).
     // first and second are { label, html }; the first is chosen to begin with. The first option
     // is green and the second red, or the other way round when reversed is true.
-    function buildSlider(name, first, second, reversed) {
+    function m2BuildSlider(name, first, second, reversed) {
         return '<div class="slider' + (reversed ? ' slider-reversed' : '') + '">' +
             '<div class="slider-banner" role="radiogroup" aria-label="' + first.label + ' or ' + second.label + '">' +
             '<div class="slider-track">' +
@@ -285,7 +285,7 @@
                     '<p><strong>Test it before sharing.</strong> The teacher pastes a declaration into a conversation with the agent and checks the reply. Here is a real one:</p>' +
                     '<blockquote class="declaration-quote"><p>“In this report generative AI in the form of ChatGPT has been used to assist with issues related to LaTex formatting but it has not contributed to the contents of the report.”</p></blockquote>' +
                     '<p>For comparison, the teacher also asks for feedback in a general chat with an AI chatbot, without the instructions and skill of the agent. Here are the results:</p>' +
-                    buildSlider('m2-reply', {
+                    m2BuildSlider('m2-reply', {
                         label: 'Agent feedback',
                         html: '<div class="reply-box"><p class="reply-label">Agent feedback</p>' +
                             '<p>Tool: Clear · Purpose: Clear · Documentation: Unclear · Level: <strong>Incomplete</strong></p>' +
@@ -310,7 +310,7 @@
                     '</li>' +
                     '<li>' +
                     '<p><strong>A student gets feedback.</strong> A student pastes a declaration with a single entry into the agent, revises it based on the feedback, and tries again. Here are the results:</p>' +
-                    buildSlider('m2-student', {
+                    m2BuildSlider('m2-student', {
                         label: 'First try',
                         html: '<p class="reply-label">Real declaration, pasted into the agent</p>' +
                             '<blockquote class="declaration-quote"><p>“Artificial intelligence was used for language refinement, exclusively to improve the clarity of the writing. All final content has been reviewed and remains the responsibility of the author”</p></blockquote>' +
