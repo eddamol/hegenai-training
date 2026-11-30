@@ -155,6 +155,7 @@ html {
     display: block;
     width: var(--logo-size);
     height: var(--logo-size);
+    object-fit: contain; /* the mark is wider than tall */
     transform: translateY(-50%);
 }
 

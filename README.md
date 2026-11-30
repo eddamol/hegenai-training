@@ -33,7 +33,7 @@ never sent anywhere. Hosted on GitHub Pages; all links are relative.
 - `assets/module-1/`: pictures used in Module 1 (`aias-figure-1.png`)
 - `assets/module-2/`: the video in Module 2's Make it block, step 3 (`agent-setup.mp4`)
 - `assets/module-3/`: the video used in Module 3's Plan it block (`dtu-feedback-coach.mp4`; see "Layouts and video used in Module 3" below)
-- `assets/`: `logo-w.svg`, `favicon.svg` (placeholders; replace with the real files under the same names)
+- `assets/`: `HEGenAI-logo-white.png` (the mark in the header; the wordmark beside it is text), `favicon.png` (made from the same mark on a red square), and the footer logos `HEGenAI-logo-text-red.png` and `EU-emplem-co-founded.png`
 - `.nojekyll`: switches off Jekyll on GitHub Pages
 
 ## Preview
