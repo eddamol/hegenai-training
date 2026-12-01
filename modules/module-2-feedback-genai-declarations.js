@@ -350,27 +350,6 @@
                                 { text: "Vague.", note: "“Correct spelling and wording” is a clear purpose. Vague is only for an unclear tool or purpose. See the purpose test under How declarations are rated." }
                             ]
                         }
-                        // Questions 2 and 3 are kept here for later use.
-                        // {
-                        //     id: "m2-sc2",
-                        //     prompt: "While testing (step 3), the agent rates “DeepL, to translate my notes into English. No record available.” as Incomplete, because the entry does not say where in the work it was used. Is the agent right?",
-                        //     correct: 1,
-                        //     options: [
-                        //         { text: "Yes. A purpose must say where in the work.", note: "Where is encouraged but never changes the level. See the purpose test under How declarations are rated." },
-                        //         { text: "No. The entry is Proper.", note: "The tool is named, the purpose is clear, and “No record available” counts as documentation. The agent added a requirement the guide does not make. **Make it** shows how to fix this." },
-                        //         { text: "No. The entry is Vague, because no version is given.", note: "A version is never needed. See the tool test under How declarations are rated." }
-                        //     ]
-                        // },
-                        // {
-                        //     id: "m2-sc3",
-                        //     prompt: "Next term, you want the agent for a second course. What do you change?",
-                        //     correct: 0,
-                        //     options: [
-                        //         { text: "The course name in the instructions.", note: "The guide and the skill stay the same, so a level means the same on every course. See step 2 under How the agent is built." },
-                        //         { text: "The rating rules in the skill, to fit the new course.", note: "The skill is the same for every course, so the levels mean the same everywhere. See step 2 under How the agent is built." },
-                        //         { text: "Nothing. You share the same agent with the new class.", note: "The guide in the instructions names the course, so it needs the new name. See step 2 under How the agent is built." }
-                        //     ]
-                        // }
                     ]
                 }
             },
@@ -378,15 +357,6 @@
                 id: "try",
                 minutes: 10,
                 html: '<p>In this block, you rate one declaration the way the agent does: First each entry, then the whole declaration.</p>' +
-                    // Switched off for now:
-                    // '<div class="callout">' +
-                    // '<h3 class="callout-title">What to aim for</h3>' +
-                    // '<ul>' +
-                    // '<li>Rate each entry on tool, purpose and documentation before you pick its level.</li>' +
-                    // '<li>Give the declaration the level of its weakest entry.</li>' +
-                    // '<li>Name the rule behind each level. That is how you spot the agent’s mistakes.</li>' +
-                    // '</ul>' +
-                    // '</div>' +
                     '<p>Here is an example of a declaration from an environmental engineering report:</p>' +
                     '<blockquote class="declaration-quote guide-page">' +
                     '<p><strong>Entry 1:</strong> “Grammarly, to correct spelling and grammar. No record available.”</p>' +
@@ -478,18 +448,6 @@
                                 { text: "Vague", note: "Entry 3 is Vague, and the declaration takes the level of its weakest entry. One unclear purpose is enough." }
                             ]
                         }
-                        // Switched off for now, together with the "try-agent-reply" material:
-                        // {
-                        //     id: "m2-try5",
-                        //     prompt: "Now check the agent. Open its reply to the same declaration. The overall level is right, but one entry is rated wrong. Which one?",
-                        //     action: { label: "Open the agent’s reply", resource: "try-agent-reply" },
-                        //     correct: 0,
-                        //     options: [
-                        //         { text: "Entry 1", note: "The agent marked the purpose unclear because no section is named. Where never changes the level, so entry 1 is Proper, and the student would rewrite an entry that was fine. The overall level hides the mistake, because entry 3 is Vague anyway. So when you test your agent in **Make it**, check each entry, not only the overall level." },
-                        //         { text: "Entry 2", note: "“On request” is not a record, so Incomplete is right, and the next step asks for one." },
-                        //         { text: "Entry 3", note: "“Help” leaves the purpose unclear, so Vague is right, and the next step asks what ChatGPT did." }
-                        //     ]
-                        // }
                     ]
                 }
             },
@@ -586,13 +544,13 @@
                     '</li>' +
                     '<li>' +
                     '<p><strong>Download the practice log (optional).</strong> It takes about 15 minutes and walks you through steps 2 and 3 for your own course. A colleague tries your agent, you check at least one reply, and you plan when students get it.</p>' +
-                    '<p><a class="pill-button" href="downloads/practice-log-module-2.docx" download>Download the practice log (Word)</a></p>' +
+                    '<p><a class="pill-button" href="downloads/module-2/practice-log-module-2.docx" download>Download the practice log (Word)</a></p>' +
                     '</li>' +
                     '</ol>' +
                     '<details class="dropdown">' +
                     '<summary>Want a certificate of completion?</summary>' +
                     '<div class="dropdown-body">' +
-                    '<p>If you take part in a facilitated session, opt in through the short survey after the session. Hand in your practice log within 2 weeks, and you receive a certificate of completion by email. It shows that you have applied the method in your own work setting, not only completed the module.</p>' +
+                    '<p>If you take part in a facilitated session that offers certificates, hand in your practice log within 2 weeks of the session, as your facilitator explains, and you receive a certificate of completion by email. It shows that you have applied the method in your own work setting, not only completed the module.</p>' +
                     '</div>' +
                     '</details>' +
                     '<details class="dropdown">' +
@@ -703,29 +661,6 @@
                     '</div>' +
                     '</details>'
             }
-            // Hidden for now, together with question m2-try5 in Try it:
-            // {
-            //     id: "try-agent-reply",
-            //     group: "Examples",
-            //     title: "The agent’s reply",
-            //     html: '<p class="resource-note">(An example written for this module: one agent reply to the declaration in Try it.)</p>' +
-            //         '<div class="guide-page">' +
-            //         '<p><strong>Entry 1:</strong> <i>“Grammarly, to correct spelling and grammar…”</i></p>' +
-            //         '<p>Tool: clear · Purpose: unclear · Documentation: clear · Level: Vague</p>' +
-            //         '<p>Next step: Where in your work did you use Grammarly? Name the section.</p>' +
-            //         '<hr class="entry-divider">' +
-            //         '<p><strong>Entry 2:</strong> <i>“Microsoft Copilot, to suggest a structure…”</i></p>' +
-            //         '<p>Tool: clear · Purpose: clear · Documentation: unclear · Level: Incomplete</p>' +
-            //         '<p>Next step: Can a reader see your prompts? Add a link or an appendix, or write “No record available”.</p>' +
-            //         '<hr class="entry-divider">' +
-            //         '<p><strong>Entry 3:</strong> <i>“ChatGPT, for help with the data analysis…”</i></p>' +
-            //         '<p>Tool: clear · Purpose: unclear · Documentation: clear · Level: Vague</p>' +
-            //         '<p>Next step: What did you ask ChatGPT to do? Say it in this entry.</p>' +
-            //         '<hr class="entry-divider">' +
-            //         '<p><strong>Overall:</strong> Vague (based on the weakest entry).</p>' +
-            //         '<p>This is AI-generated feedback on your declaration against the course guide. It can be wrong and it is not a grade. Your teacher decides how your work is assessed.</p>' +
-            //         '</div>'
-            // }
         ],
         texts: [
             {
@@ -751,8 +686,8 @@
             }
         ],
         sources: '<ul class="reference-list">' +
-            '<li>Gonsalves, C. (2025). Addressing student non-compliance in AI use declarations: Implications for academic integrity and assessment in higher education. <i>Assessment &amp; Evaluation in Higher Education, 50</i>(4), 592–606. <a href="https://doi.org/10.1080/02602938.2024.2415654">https://doi.org/10.1080/02602938.2024.2415654</a></li>' +
-            '<li>Hattie, J., &amp; Timperley, H. (2007). The power of feedback. <i>Review of Educational Research, 77</i>(1), 81–112. <a href="https://doi.org/10.3102/003465430298487">https://doi.org/10.3102/003465430298487</a></li>' +
+            '<li>Gonsalves, C. (2025). Addressing student non-compliance in AI use declarations: Implications for academic integrity and assessment in higher education. <i>Assessment &amp; Evaluation in Higher Education, 50</i>(4), 592–606. <a href="https://doi.org/10.1080/02602938.2024.2415654" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/02602938.2024.2415654</a></li>' +
+            '<li>Hattie, J., &amp; Timperley, H. (2007). The power of feedback. <i>Review of Educational Research, 77</i>(1), 81–112. <a href="https://doi.org/10.3102/003465430298487" target="_blank" rel="noopener noreferrer">https://doi.org/10.3102/003465430298487</a></li>' +
             '<li>Mahmud, M. R. (2026). <i>Analysis workflow for examining generative AI declarations in DTU master’s theses</i> [Unpublished master’s thesis]. Technical University of Denmark. Real declarations quoted in this module are from the dataset behind this thesis, shared by the author for this module.</li>' +
             '</ul>'
     });

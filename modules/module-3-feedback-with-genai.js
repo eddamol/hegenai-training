@@ -359,13 +359,13 @@
                     '</li>' +
                     '<li>' +
                     '<p><strong>Fill in the practice log.</strong> This is optional if you want to practise and prepare to share the agent with students. The practice log guides you through three steps: Use it, Check it, Reflect on it. It should take 10-20 minutes to fill out.</p>' +
-                    '<p><a class="pill-button" href="downloads/practice-log-module-3.docx" download>Download the practice log (Word)</a></p>' +
+                    '<p><a class="pill-button" href="downloads/module-3/practice-log-module-3.docx" download>Download the practice log (Word)</a></p>' +
                     '</li>' +
                     '</ol>' +
                     '<details class="dropdown">' +
                     '<summary>Want a certificate of completion?</summary>' +
                     '<div class="dropdown-body">' +
-                    '<p>If you take part in a facilitated session, opt in through the short survey after the session. Hand in your practice log within 2 weeks, and you receive a certificate of completion by email. It shows that you have applied the method in your own work setting, not only completed the module.</p>' +
+                    '<p>If you take part in a facilitated session that offers certificates, hand in your practice log within 2 weeks of the session, as your facilitator explains, and you receive a certificate of completion by email. It shows that you have applied the method in your own work setting, not only completed the module.</p>' +
                     '</div>' +
                     '</details>' +
                     '<details class="dropdown">' +
@@ -643,8 +643,8 @@
             }
         ],
         sources: '<ul class="reference-list">' +
-            '<li>Hattie, J., &amp; Timperley, H. (2007). The power of feedback. <i>Review of Educational Research, 77</i>(1), 81–112. <a href="https://doi.org/10.3102/003465430298487">https://doi.org/10.3102/003465430298487</a></li>' +
-            '<li>Nicol, D. J., &amp; Macfarlane-Dick, D. (2006). Formative assessment and self-regulated learning: A model and seven principles of good feedback practice. <i>Studies in Higher Education, 31</i>(2), 199–218. <a href="https://doi.org/10.1080/03075070600572090">https://doi.org/10.1080/03075070600572090</a></li>' +
+            '<li>Hattie, J., &amp; Timperley, H. (2007). The power of feedback. <i>Review of Educational Research, 77</i>(1), 81–112. <a href="https://doi.org/10.3102/003465430298487" target="_blank" rel="noopener noreferrer">https://doi.org/10.3102/003465430298487</a></li>' +
+            '<li>Nicol, D. J., &amp; Macfarlane-Dick, D. (2006). Formative assessment and self-regulated learning: A model and seven principles of good feedback practice. <i>Studies in Higher Education, 31</i>(2), 199–218. <a href="https://doi.org/10.1080/03075070600572090" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/03075070600572090</a></li>' +
             '</ul>'
     });
 }());

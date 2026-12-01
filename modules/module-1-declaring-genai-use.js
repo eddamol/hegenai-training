@@ -156,9 +156,6 @@
                     '<p><a href="assets/module-1/aias-figure-1.png" data-open-image data-title="The AI Assessment Scale" data-alt="The AI Assessment Scale: five levels of AI use, from No AI to AI Exploration">See the original figure</a></p>' +
                     '</div>' +
                     '</details>',
-//                        '<h3>Your judgement</h3>' +
-//                        '<p>In step 5, you judged which uses of GenAI would replace what the assignment assesses. In <a href="#block-make">Make it</a> you judge the GenAI draft itself, with the checklist.</p>'
-                    
                 quiz: {
                     title: "Self-check",
                     intro: "One question that applies to the practice case.",
@@ -268,13 +265,13 @@
                     '<li><p><strong>Check your policy and guide against existing rules.</strong> Before you hand out the AI policy and declaration guide, check it against your institution’s and programme’s GenAI rules, and fix anything that conflicts (Heaps, 2024).</p></li>' +
                     '<li><p><strong>Hand out the guide.</strong> It is ideal to raise GenAI in the first week of the course, and again when you set the assignment (Heaps, 2024). No assignment coming up? Give it to a peer or colleague, and ask them to write a declaration for an imagined use. That way, you test the guide before students get it.</p></li>' +
                     '<li><p><strong>Fill in the practice log.</strong> This is optional if you want to practise and prepare to share the policy and guide with students. The practice log guides you through three steps: Use it, Check it, Reflect on it. It should take about 10 minutes to fill out.</p>' +
-                    '<p><a class="pill-button" href="downloads/practice-log-module-1.docx" download>Download the practice log (Word)</a></p>' +
+                    '<p><a class="pill-button" href="downloads/module-1/practice-log-module-1.docx" download>Download the practice log (Word)</a></p>' +
                     '</li>' +
                     '</ol>' +
                     '<details class="dropdown">' +
                     '<summary>Want a certificate of completion?</summary>' +
                     '<div class="dropdown-body">' +
-                    '<p>If you take part in a facilitated session, opt in through the short survey after the session. Hand in your practice log within 2 weeks, and you receive a certificate of completion by email. It shows that you have applied the method in your own work setting, not only completed the module.</p>' +
+                    '<p>If you take part in a facilitated session that offers certificates, hand in your practice log within 2 weeks of the session, as your facilitator explains, and you receive a certificate of completion by email. It shows that you have applied the method in your own work setting, not only completed the module.</p>' +
                     '</div>' +
                     '</details>' +
                     '<details class="dropdown">' +
@@ -463,10 +460,10 @@
             }
         ],
         sources: '<ul class="reference-list">' +
-            '<li>Gonsalves, C. (2025). Addressing student non-compliance in AI use declarations: Implications for academic integrity and assessment in higher education. <i>Assessment &amp; Evaluation in Higher Education, 50</i>(4), 592–606. <a href="https://doi.org/10.1080/02602938.2024.2415654">https://doi.org/10.1080/02602938.2024.2415654</a></li>' +
-            '<li>Heaps, T. (2024). Setting policy and communicating expectations. In <i>Generative artificial intelligence: Practical uses in education</i> (ch. 4). Pressbooks. <a href="https://pressbooks.openedmb.ca/aiineducation/chapter/setting-policy-and-communicating-expectations/">https://pressbooks.openedmb.ca/aiineducation/chapter/setting-policy-and-communicating-expectations/</a> (CC BY 4.0)</li>' +
-            '<li>Perkins, M., Roe, J., &amp; Furze, L. (2025). The AI Assessment Scale revisited: A framework for educational assessment. <i>Journal of University Teaching and Learning Practice, 22</i>(7). <a href="https://doi.org/10.53761/rrm4y757">https://doi.org/10.53761/rrm4y757</a> Preprint: <a href="https://arxiv.org/abs/2412.09029">https://arxiv.org/abs/2412.09029</a> (CC BY-NC-SA 4.0)</li>' +
-            '<li>The University of Queensland Library. (2026). <i>Guide to acknowledging and referencing AI</i>. <a href="https://guides.library.uq.edu.au/referencing/acknowledging-and-referencing-ai">https://guides.library.uq.edu.au/referencing/acknowledging-and-referencing-ai</a> (CC BY-NC 4.0)</li>' +
+            '<li>Gonsalves, C. (2025). Addressing student non-compliance in AI use declarations: Implications for academic integrity and assessment in higher education. <i>Assessment &amp; Evaluation in Higher Education, 50</i>(4), 592–606. <a href="https://doi.org/10.1080/02602938.2024.2415654" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/02602938.2024.2415654</a></li>' +
+            '<li>Heaps, T. (2024). Setting policy and communicating expectations. In <i>Generative artificial intelligence: Practical uses in education</i> (ch. 4). Pressbooks. <a href="https://pressbooks.openedmb.ca/aiineducation/chapter/setting-policy-and-communicating-expectations/" target="_blank" rel="noopener noreferrer">https://pressbooks.openedmb.ca/aiineducation/chapter/setting-policy-and-communicating-expectations/</a> (CC BY 4.0)</li>' +
+            '<li>Perkins, M., Roe, J., &amp; Furze, L. (2025). The AI Assessment Scale revisited: A framework for educational assessment. <i>Journal of University Teaching and Learning Practice, 22</i>(7). <a href="https://doi.org/10.53761/rrm4y757" target="_blank" rel="noopener noreferrer">https://doi.org/10.53761/rrm4y757</a> Preprint: <a href="https://arxiv.org/abs/2412.09029" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2412.09029</a> (CC BY-NC-SA 4.0)</li>' +
+            '<li>The University of Queensland Library. (2026). <i>Guide to acknowledging and referencing AI</i>. <a href="https://guides.library.uq.edu.au/referencing/acknowledging-and-referencing-ai" target="_blank" rel="noopener noreferrer">https://guides.library.uq.edu.au/referencing/acknowledging-and-referencing-ai</a> (CC BY-NC 4.0)</li>' +
             '</ul>'
     });
 }());
