@@ -532,7 +532,7 @@
                 form: {
                     id: "make",
                     unnumbered: true,
-                    readyLine: { what: "instructions", plural: true, where: "step 3 below" },
+                    readyLine: { what: "instructions", plural: true, where: "step 2 below" },
                     fields: [
                         {
                             title: "Your checked rubric",
@@ -826,7 +826,7 @@
                     "{{name|[assignment name]}}. {{description|[description]}}",
                     "# Rubric (judge only these criteria)",
                     "Levels, from lowest to highest: {{levels|Beginning, Developing, Meets, Exceeds}}.",
-                    "{{rubric|[your checked rubric, from step 2]}}",
+                    "{{rubric|[your checked rubric, from step 1]}}",
                     "# What the student pastes",
                     "Their whole draft or one or more sections of it."
                 ]
