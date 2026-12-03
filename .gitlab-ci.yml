@@ -2,6 +2,8 @@
 # copied into public/; README.md and dot-files stay out.
 pages:
   image: alpine:latest
+  tags:
+    - docker
   script:
     - mkdir public
     - cp index.html modules.html module.html about.html privacy.html public/
